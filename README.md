@@ -1,6 +1,6 @@
 # Ember
 
-**A clean, glassy Discord bot hoster desktop app for Windows — no terminal needed.** Ember opens as its own app window, lets you manage `DISCORD_TOKEN`, `CLIENT_ID`, `CLIENT_SECRET`, and custom `.env` settings with buttons, streams live color-coded logs, restarts crashed bots automatically, and connects straight to the Ember site.
+**A clean, frosted-glass Discord bot hoster desktop app for Windows — no terminal needed.** Ember opens as its own app window, lets you manage `DISCORD_TOKEN`, `CLIENT_ID`, `CLIENT_SECRET`, and custom `.env` settings with buttons, streams live color-coded logs, restarts crashed bots automatically, and connects straight to the Ember site.
 
 - **Website:** https://ember-site-3k9.pages.dev
 - **Get a free key:** https://ember-site-3k9.pages.dev/keys
@@ -23,31 +23,32 @@ Grab the newest exe from [Releases](https://github.com/iprovidetheimportance/emb
 
 ```powershell
 Invoke-WebRequest `
-  -Uri "https://github.com/iprovidetheimportance/ember/releases/download/v2.2.0/ember-2.2.0-win-x64.exe" `
-  -OutFile "ember-2.2.0-win-x64.exe"
+  -Uri "https://github.com/iprovidetheimportance/ember/releases/download/v2.3.0/ember-2.3.0-win-x64.exe" `
+  -OutFile "ember-2.3.0-win-x64.exe"
 
-Get-FileHash .\ember-2.2.0-win-x64.exe -Algorithm SHA256
+Get-FileHash .\ember-2.3.0-win-x64.exe -Algorithm SHA256
 ```
 
-**v2.2.0** — `ember-2.2.0-win-x64.exe` · 99,796,480 bytes (95.2 MB)
+**v2.3.0** — `ember-2.3.0-win-x64.exe` · 99,808,256 bytes (95.2 MB)
 
 ```text
-SHA-256  86775186984327242b655c2274c4a60a101e23b37c638c5a9a2cef13a1087c23
+SHA-256  097434990640df79c668157131c679e9774df46f7ee83b880911aa86e1bc83e0
 ```
 
 > Because the exe is not code-signed, Windows SmartScreen might show a warning the first time ("More info -> Run anyway"). You can verify the SHA-256 code above first.
 
-## What is new in v2.2.0
+## What is new in v2.3.0
 
-- **No more terminal:** Double-clicking `ember-2.2.0-win-x64.exe` opens the frosted-glass **Ember Desktop App** window with zero black console popup (Windows GUI subsystem).
-- **Env & Tokens Manager:** Add and manage `DISCORD_TOKEN`, `CLIENT_ID`, `CLIENT_SECRET`, `GUILD_ID`, `PUBLIC_KEY`, `WEBHOOK_URL`, `MONGODB_URI`, and custom variables globally (shared across all bots) or per bot — hidden by default, `.env` import/export, and **Save & Restart**.
-- **Full Site Integration:** See live status for the site, Cloudflare KV, GitHub Releases, and work.ink right inside the **Key & Site** tab, plus key activation, self-test, support links, and one-click updates.
-- **Live Logs & Backups:** Color-coded streaming logs with filters/search, dated zip backups, Explorer quick-open, and Windows folder picker (`Browse`).
-- **Clean closing:** Stopping/closing Ember cleanly shuts down child bots (toggleable in Settings) and removes temp profile files.
+- **Full frosted Glass UI:** Upgraded both the desktop app and the entire website with deeper translucent glass panels, subtle hairline grid overlays, warm aurora glow, and crisp pill controls.
+- **Better Bots Dashboard:** Added per-bot **auto-start** toggle, **Open** folder button, and one-click restart counter reset.
+- **Smarter Env & Tokens:** Added variable search/filter, **Show All / Hide All** toggle, and an **Inherited from Global** banner when editing a specific bot.
+- **Better Live Logs:** Added live line counter, **Open Log** file button, and fixed initial bot log selection when opening straight into the Logs tab.
+- **Update Badge:** Background startup update check shows a subtle `Update vX.Y.Z` pill in the topbar when a newer release is ready.
+- **Site preview gallery:** Real screenshots of all 6 app tabs with click-to-zoom lightbox preview.
 
 ## Quick start
 
-1. Download and double-click `ember-2.2.0-win-x64.exe`.
+1. Download and double-click `ember-2.3.0-win-x64.exe`.
 2. Open https://ember-site-3k9.pages.dev/keys, finish the quick work.ink step (one free key every 2 hours), and copy your key.
 3. In Ember, open **Key & Site**, paste your key, and press **Activate**.
 4. In **Bots**, click **+ Add Bot** and pick your folder using **Browse**.
