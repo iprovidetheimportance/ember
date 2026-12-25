@@ -1,6 +1,6 @@
 # Ember
 
-**A portable, themeable frosted-glass Discord bot hoster desktop app for Windows — no terminal needed.** Ember runs from any folder (with safe fallback so `System32` permission errors never happen), loads keys straight from the website, lets you claim daily streak rewards, pick custom UI themes (`Ember`, `OLED Dark`, `Crimson`, `Emerald`, `Ocean`), install runtimes (`Node.js LTS`, `npm`, `Python`, `tar`, `winget`), and stream updates with auto-replace & relaunch.
+**A real native Windows WPF Discord bot hoster (not a web wrapper!) — only ~146 KB, instant launch, live waterfall frosted-glass UI, warm splash chime sound, and zero terminal popup.** Ember runs portably from any folder (with safe fallback so `System32` permission errors never happen), loads keys straight from the website, lets you claim daily streak rewards, pick custom UI themes (`Ember`, `OLED Dark`, `Crimson`, `Emerald`, `Ocean`), manage `DISCORD_TOKEN` / `CLIENT_ID` / `CLIENT_SECRET`, create native `.zip` backups, and stream updates with auto-replace & relaunch.
 
 - **Website:** https://ember-site-3k9.pages.dev
 - **Get a free key & Daily Rewards:** https://ember-site-3k9.pages.dev/keys
@@ -14,37 +14,36 @@
 
 | Platform | Status |
 | --- | --- |
-| **Windows x64** | **Available (Portable)** — Windows 10 or 11 |
+| **Windows x64** | **Available (Real Native WPF Exe · Portable)** — Windows 10 or 11 |
 | Linux x64 | In progress (computed dynamically from weighted milestones in `lib/linux.ts`) |
 
 ## Download
 
-Grab the newest portable exe from [Releases](https://github.com/iprovidetheimportance/ember/releases/latest), or run:
+Grab the newest native exe from [Releases](https://github.com/iprovidetheimportance/ember/releases/latest), or run:
 
 ```powershell
 Invoke-WebRequest `
-  -Uri "https://github.com/iprovidetheimportance/ember/releases/download/v2.6.0/ember-2.6.0-win-x64.exe" `
-  -OutFile "ember-2.6.0-win-x64.exe"
+  -Uri "https://github.com/iprovidetheimportance/ember/releases/download/v2.7.0/ember-2.7.0-win-x64.exe" `
+  -OutFile "ember-2.7.0-win-x64.exe"
 
-Get-FileHash .\ember-2.6.0-win-x64.exe -Algorithm SHA256
+Get-FileHash .\ember-2.7.0-win-x64.exe -Algorithm SHA256
 ```
 
-**v2.6.0** — `ember-2.6.0-win-x64.exe` · 99,859,456 bytes (95.2 MB)
+**v2.7.0** — `ember-2.7.0-win-x64.exe` · 149,504 bytes (146.0 KB)
 
 ```text
-SHA-256  981508b83f466c3f7a9e2dc7c24c6b4e0519a85919f481da445112ccab3ffa4a
+SHA-256  2d078ad03943610240b715e3f6a964cb41cc795818d42091c44b16fcbfaaa986
 ```
 
-> Because the exe is not code-signed, Windows SmartScreen might show a warning the first time ("More info -> Run anyway"). You can verify the SHA-256 code above first.
+> Built purely with Windows .NET Framework WPF (`csc.exe`) — **zero browser window, zero Chromium download, zero 95 MB bloat**. Because the exe is not code-signed yet, Windows SmartScreen might show a warning the first time ("More info -> Run anyway"). You can verify the SHA-256 code above first.
 
-## What is new in v2.6.0
+## What is new in v2.7.0
 
-- **Real Linux progress tracker:** Computed from weighted milestones (`lib/linux.ts`) instead of a hardcoded number, exposed live on `/api/version`, `/`, `/features`, and `/download`.
-- **Daily Streak Rewards (`/api/rewards` + Rewards tab):** Claim daily bonuses (`+6h` → `+12h` → `+1d` → `+36h` → `+2d` at 7-day streak) on `/keys` or inside Ember's new **Rewards** tab.
-- **UI Theme Picker & OLED Dark Theme:** Switch between `Ember`, `OLED Dark`, `Crimson`, `Emerald`, and `Ocean` on both the website and the desktop app, plus **Compact layout** and **Reduced motion** toggles.
-- **Fixed `ember://` Link Handling:** Forwards keys cleanly to an already-running Ember window (`127.0.0.1:48721`) before launching a new instance, eliminating duplicate windows and broken quote parsing.
-- **Real Installable PWA & Security:** Added `/sw.js` service worker, upgraded `manifest.json`, glowing **Install App** button, and hardened HSTS / COOP / Permissions-Policy headers.
-- **Scroll Animations & Upgraded Key Modal:** Added smooth IntersectionObserver scroll-reveal sections, top scroll progress bar, security fingerprint badges in the key claim modal, and glowing rounded controls everywhere.
+- **Real Native Windows WPF Desktop App (~146 KB):** Replaces the old browser `--app=` wrapper and 95 MB Node SEA binary with a true native C# WPF executable featuring custom frameless dark glass chrome, minimize/maximize/close controls, and instant startup.
+- **Full-Background Cascading Waterfall UI:** Animated vertical waterfall light streams, drifting warm aurora blades, bottom mist basin, and rising ember sparks on **both** the website (`<canvas>`) and the native Windows app!
+- **Warm Splash Chime Sound + No-Logo 3-Dot Loading Screen:** Pure black loading splash with sequential `1 → 2 → 3` glowing dots paired with a synthesized crystalline 3-note chime chord (toggleable in Settings).
+- **Enhanced Admin Requests & Key Management:** Search, status (`All`/`Open`/`Resolved`), type filters, Copy Key, and 1-click **Unbind & Resolve** directly inside `/key/management`.
+- **Everything built in:** Portable storage + `System32` EPERM fix, `127.0.0.1:48721` key bridge + single-instance `ember://` links, 1-day Quick Codes, Daily Streak Rewards (`/api/rewards`), UI Theme Picker (`Ember`, `OLED Dark`, `Crimson`, `Emerald`, `Ocean`), native `.zip` backups, Runtime Checker, Desktop Shortcut creator, Tutorial tab, and streaming self-updater with auto-replace & relaunch.
 
 ## Notes
 
