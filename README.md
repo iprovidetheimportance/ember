@@ -33,10 +33,10 @@ Invoke-WebRequest `
 Get-FileHash .\ember-2.0.0-win-x64.exe -Algorithm SHA256
 ```
 
-**v2.0.0** — `ember-2.0.0-win-x64.exe` · 99,735,552 bytes (95.1 MB)
+**v2.0.0** — `ember-2.0.0-win-x64.exe` · 99,736,064 bytes (95.1 MB)
 
 ```text
-SHA-256  dc54bffc2f8604ef9be6459a543517090faaf5e74d85314cbe267904e36288af
+SHA-256  81df02e9d6098bd389193bb2a6abb20262f8814b28a2a94d8c36a6e80ba0077d
 ```
 
 The hash printed by PowerShell must match the digest above character for character. `ember update`
